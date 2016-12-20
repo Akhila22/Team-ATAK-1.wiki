@@ -34,7 +34,7 @@
 
 17)Integrating all modules 
 
-Additional tasks:
+### Additional tasks:
 
 18)Adding restaurants to favorites
 
@@ -43,7 +43,7 @@ Additional tasks:
 20)Supporting rating for restaurants
 
 
-Schedule:
+### Schedule:
 
 1)UI development 								-	2 weeks
 
