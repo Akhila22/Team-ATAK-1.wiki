@@ -1,6 +1,6 @@
-Apple Planning:
+# Apple Planning:
 
-Major tasks:
+### Major tasks:
 
 1)Creating Administrator UI
 
