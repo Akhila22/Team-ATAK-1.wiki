@@ -3,25 +3,44 @@ Apple Planning:
 Major tasks:
 
 1)Creating Administrator UI
+
 2)Creating  User UI
+
 3)Creating Restaurants Database either manually or importing open data(this is done by administrator)
+
 4)Implementing Rest API to add ,delete ,update restaurants
+
 5)Connecting front end with back end
+
 7)Functionality to show nearby restaurants
+
 8)Functionality to filter on open/closed restaurants
+
 9)Functionality to show restaurants in a list
+
 10)Functionality to show restaurants on a map
+
 11)Functionality to show details of a restaurant on clicking it
+
 12)Functionality to go to homepage and Facebook page of a restaurant
+
 13)Providing call service 
+
 14)Showing distance of the restaurant from current location
+
 15)Providing search by name of restaurant and street name
+
 16)Authentication for Administrator as only he can manage restaurants data
+
 17)Integrating all modules 
+
 Additional tasks:
+
 18)Adding restaurants to favorites
+
 19)Showing closest route from current location
-20)Supporting rating for restaurants.
+
+20)Supporting rating for restaurants
 
 
 Schedule:
