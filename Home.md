@@ -27,12 +27,21 @@ Additional tasks:
 Schedule:
 
 1)UI development 									2 weeks
+
 2)Database operations by Admin ,Admin authentication 			                1 week
+
 3)Connecting backend to front end 						        1 week
+
 4)Showing nearby restaurants in a list and on map				        2 weeks
+
 5)Filtering open/closed restaurants ,details of restaurant and linking to home page     2 weeks
+
 6)Call service 									        1 week
+
 7)Search by name and street 							        1 week
+
 8)Distance finding 									1 week
+
 9)Additional tasks 									1 week
+
 10)Deployment Complete working app 						        1 week
