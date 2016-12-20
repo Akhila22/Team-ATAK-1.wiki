@@ -40,7 +40,7 @@ Schedule:
 
 7)Search by name and street 							    -    1 week
 
-8)Distance finding 									-1 week
+8)Distance finding 								-   1 week
 
 9)Additional tasks 								-	1 week
 
